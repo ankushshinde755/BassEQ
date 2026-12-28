@@ -3,6 +3,7 @@
 [![Release](https://img.shields.io/github/v/release/ankushshinde755/BassEQ?style=flat-square&label=RELEASE&color=2563EB)](https://github.com/ankushshinde755/BassEQ/releases/latest)
 [![Release APK](https://img.shields.io/badge/RELEASE%20APK-29%20KB-00C853?style=flat-square)](https://github.com/ankushshinde755/BassEQ/releases/latest)
 [![Get it on Obtainium](https://img.shields.io/badge/GET%20IT%20ON-OBTAINIUM-8E24AA?style=flat-square)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.ankush.basseq%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fankushshinde755%2FBassEQ%22%2C%22author%22%3A%22ankushshinde755%22%2C%22name%22%3A%22BassEQ%22%7D)
+[![License](https://img.shields.io/badge/LICENSE-MIT-F57C00?style=flat-square)](LICENSE)
 
 > **1-Tap Download:** [Download Latest Release APK](https://github.com/ankushshinde755/BassEQ/releases/latest)
 
