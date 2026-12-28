@@ -1,9 +1,26 @@
-*.jks
-*.keystore
-*.apk
-*.aab
-.gradle/
+# Build outputs & caches
 build/
 app/build/
-local.properties
+.gradle/
 .idea/
+.cxx/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Signing keystores & secrets (NEVER commit these)
+*.jks
+*.keystore
+signing.properties
+keystore.properties
+local.properties
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.bak
