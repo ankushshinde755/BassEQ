@@ -1,26 +1,29 @@
-# Build outputs & caches
-build/
-app/build/
-.gradle/
-.idea/
-.cxx/
-captures/
-*.apk
-*.aab
-*.ap_
-*.dex
-*.class
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.token
+*.secret
+*.credentials
+credentials.json
+secrets.json
+service-account*.json
+firebase-adminsdk*.json
 
-# Signing keystores & secrets (NEVER commit these)
-*.jks
-*.keystore
-signing.properties
-keystore.properties
-local.properties
+# Private signing keys and certificates
+*.pem
+*.p12
+*.pfx
+*.p8
+*.key
 
-# OS & editor files
-.DS_Store
-Thumbs.db
-*~
-*.swp
-*.bak
+# Additional IDE, build, and diagnostic files
+.vscode/
+*.iml
+.externalNativeBuild/
+.kotlin/
+out/
+*.log
+*.hprof
+*.jfr
