@@ -9,7 +9,9 @@
 
 A lightweight, 100% offline liquid DSP audio equalizer for Android phones, tablets, Android TV, and Fire TV Stick. BassEQ uses pure Android SDK audio effects to tune bass, treble, loudness, and system output routes while keeping all settings on-device.
 
-<img width="1440" height="3408" alt="Screenshot_2026_1229_000058" src="https://github.com/user-attachments/assets/e96c3128-6c25-4738-a675-fdf26cb43ad3" />
+<p align="center">
+  <img width="360" alt="BassEQ app screenshot" src="https://github.com/user-attachments/assets/e96c3128-6c25-4738-a675-fdf26cb43ad3">
+</p>
 
 
 ## Features
