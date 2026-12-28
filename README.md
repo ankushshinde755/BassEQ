@@ -57,3 +57,7 @@ BassEQ/
 +-- proguard-rules.pro
 +-- README.md
 ```
+
+## License
+
+BassEQ is distributed under the MIT License. See [LICENSE](LICENSE) for details.
